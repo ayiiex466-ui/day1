@@ -1,0 +1,6 @@
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+#hint{position:fixed;left:0;right:0;bottom:14px;text-align:center;font:11px Arial,sans-serif;color:#ffffff40;pointer-events:none}
+#start{position:fixed;inset:0;display:grid;place-items:center;background:#000;color:#fff;font:600 18px Arial,sans-serif;letter-spacing:.1em;cursor:pointer;z-index:10;transition:opacity .6s}
+#start.off{opacity:0;pointer-events:none}
+#mute{position:fixed;top:14px;right:14px;z-index:5;background:#ffffff14;border:1px solid #ffffff30;color:#fff;border-radius:50%;width:38px;height:38px;font-size:16px;cursor:pointer;display:none}
